@@ -2,7 +2,7 @@
 
 **It’s a bird! No, it’s a plane! No, it’s a fat Doro!**
 
-Doroware is a Windows desktop companion built entirely in Rust. Doro runs across your desktop, rides a scooter, and sits on window title bars.
+Doroware is a Windows desktop companion [built entirely in Rust](src/). Doro runs across your desktop, rides a scooter, and sits on window title bars.
 
 **[Download Doroware.exe for Windows x64](https://github.com/emlanang13/Doropanion-on-Desktop/releases/latest/download/Doroware.exe)** · [All releases](https://github.com/emlanang13/Doropanion-on-Desktop/releases)
 
